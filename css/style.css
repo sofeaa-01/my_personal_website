@@ -1,0 +1,108 @@
+body  
+{
+	background-color: darkseagreen;
+}
+
+nav
+{
+	background-color: seashell;
+	justify-content: space-between;
+	text-align: center;
+	padding: 20px;
+	box-shadow: 0 2px 5px darkgray;
+}
+
+nav a
+{
+	text-decoration: none;
+	color: darkseagreen;
+	margin-left: 25px;
+	font-size: 20px;
+	font-family: tahoma;
+}
+
+nav a:hover  
+{
+	color: saddlebrown;
+}
+
+h1 
+{
+	color: cornsilk;
+	text-align: center;
+	font-size: 50px;
+	font-family: courier new;
+}
+
+.box  
+{
+	background-color: cornsilk;
+	width: 400px;
+	padding: 20px;
+	border-radius: 20px;
+	margin: auto;
+	text-align: center;
+}
+
+.edu_box
+{
+	background-color: cornsilk;
+	width: 80%;
+	padding: 20px;
+	border-radius: 20px;
+	margin: auto;
+	align-items: center;
+	display: flex;
+	gap: 30px;
+	margin-bottom: 30px;
+}
+
+.gallery img 
+{
+	border-radius: 25px;
+	width: 300px;
+	margin-left: 25px;
+	border: 2px solid cornsilk;
+}
+
+.video 
+{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.video video
+{
+	border-radius: 25px;
+	width: 300px;
+	margin-left: 25px;
+	border: 2px solid cornsilk;
+}
+
+.contact_box
+{
+	background-color: cornsilk;
+	width: 400px;
+	padding: 20px;
+	border-radius: 20px;
+	margin: auto;
+	align-items: center;
+	display: flex;
+	gap: 30px;
+	margin-bottom: 30px;
+}
+
+.contact_box a
+{
+	color: darkslategrey;
+	text-decoration: none;
+	font-family: lucida console;
+	text-align: center;
+	font-size: 16px;
+}
+
+.contact_box a:hover  
+{
+	color: saddlebrown;
+}
